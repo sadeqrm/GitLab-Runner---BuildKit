@@ -26,13 +26,13 @@ failed precondition
 gr
 ```
 
-* Docker Socket میزبان داخل کانتینر Runner Mount شده بود:
+<p dir="rtl" align="right"> * Docker Socket میزبان داخل کانتینر Runner Mount شده بود:</p>
 
 ```text
 /var/run/docker.sock -> /var/run/docker.sock
 ```
 
-* Buildx از Driver پیش‌فرض Docker استفاده می‌کرد:
+<p dir="rtl" align="right">* Buildx از Driver پیش‌فرض Docker استفاده می‌کرد:</p>
 
 ```text
 NAME/NODE     DRIVER/ENDPOINT   STATUS    BUILDKIT   PLATFORMS
