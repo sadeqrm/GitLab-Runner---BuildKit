@@ -70,7 +70,7 @@ Status: Downloaded newer image for dock.uself.org/dotnet/b2b-aspnet:10.0-base
 
 ## علت اصلی
 
-BuildKit یک نسخه ناسالم یا ناسازگار از Metadata مربوط به Manifest ایمیج پایه را در Cache نگهداری کرده بود.
+<p dir="rtl" align="right"> BuildKit یک نسخه ناسالم یا ناسازگار از Metadata مربوط به Manifest ایمیج پایه را در Cache نگهداری کرده بود.</p>
 
 در زمان Build، BuildKit اندازه Manifest دریافت‌شده را با مقدار ذخیره‌شده در Descriptor مقایسه می‌کرد و به اختلاف زیر می‌رسید:
 
