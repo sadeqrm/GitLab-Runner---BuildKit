@@ -18,12 +18,9 @@ failed precondition
 ---
 
 ## محیط اجرا
-<div dir="rtl">
+<p dir="rtl" align="right">• GitLab Runner به‌صورت Docker Container اجرا شده بود.</p>
 
-- GitLab Runner به‌صورت Docker Container اجرا شده بود.
-- نام کانتینر Runner:
-
-</div>
+<p dir="rtl" align="right">• نام کانتینر Runner برابر <code>gr</code> بود.</p>
 
 ```text
 gr
