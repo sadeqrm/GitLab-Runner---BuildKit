@@ -316,4 +316,3 @@ before_script:
 3. Pull مجدد Base Image
 4. Restart کردن GitLab Runner
 5. Retry کردن Pipeline
-   ::: 
